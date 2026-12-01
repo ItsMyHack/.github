@@ -15,9 +15,9 @@ A University of Waterloo hackathon team. We show up, we build the whole thing in
 
 | Event | Project | Result |
 |---|---|---|
-| K-Dub Hacks 2026 | [**Stasis**](https://github.com/ItsMyHack/Stasis) | 🥇 1st Place |
-| K-Dub Hacks 2026 | [**DataNexus**](https://github.com/ItsMyHack/DataNexus) | 🥈 2nd Place |
-| K-Dub Hacks 2026 | [**CivicVerse**](https://github.com/ItsMyHack/CivicVerse) | 🥉 3rd Place |
+| K-Dub Hacks 2026 | [**Stasis**](https://github.com/ItsMyHack/Stasis) | 🏆 Winner |
+| K-Dub Hacks 2026 | [**DataNexus**](https://github.com/ItsMyHack/DataNexus) | 🏆 Winner |
+| K-Dub Hacks 2026 | [**CivicVerse**](https://github.com/ItsMyHack/CivicVerse) | 🏆 winner |
 | CIVIC Hack 2026 | [**Exodus**](https://github.com/ItsMyHack/exodus) | 🏆 Winner |
 
 > At K-Dub Hacks 2026 we swept the podium: 1st, 2nd and 3rd.
