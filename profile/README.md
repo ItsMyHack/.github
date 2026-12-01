@@ -11,7 +11,7 @@ A University of Waterloo hackathon team. We show up, we build the whole thing in
 
 ---
 
-## 🏆 Wins
+## 4X Winners in 2 weeks
 
 | Event | Project | Result |
 |---|---|---|
