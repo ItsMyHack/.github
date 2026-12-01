@@ -11,13 +11,13 @@ A University of Waterloo hackathon team. We show up, we build the whole thing in
 
 ---
 
-## 🏆 Wins
+## Wins
 
 | Event | Project | Result |
 |---|---|---|
-| CIVIC Hack 2026 | [**Exodus**](https://github.com/ItsMyHack/exodus) | 🥇 Winner |
+| CIVIC Hack 2026 | [**Exodus**](https://github.com/ItsMyHack/exodus) | Winner |
 
-## 🛠️ What we've built
+## What we've built
 
 | Project | Event | What it does | Demo |
 |---|---|---|---|
@@ -28,7 +28,7 @@ A University of Waterloo hackathon team. We show up, we build the whole thing in
 | [**Stasis**](https://github.com/ItsMyHack/Stasis) | K-Dub Hacks 2026 · Track 3 | "Don't organize. Just dump." Gets a small manufacturer audit-ready for ISO 9001 from the mess it already has. | [Live](https://csclub.uwaterloo.ca/~j49ni/stasis/) |
 | [**SeedFlow**](https://github.com/ItsMyHack/Seedtrack) | CommuniHacks 2026 · Challenge 3 | Seed request, inventory and order management for Youth in Food Systems. | — |
 
-## 📜 The charter
+## The charter
 
 1. **We go together.** One hackathon at a time, for as long as there are hackathons.
 2. **Ship something real.** Every project ends with a live demo anyone can click, not just slides.
