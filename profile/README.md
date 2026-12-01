@@ -5,7 +5,7 @@
 **私と、一生ハッカソンに出てくれる？**
 *Will you do hackathons with me, for the rest of our lives?*
 
-A University of Waterloo hackathon team. We show up, we build the whole thing in a weekend, and we ship it with a live demo.
+A University of Waterloo hackathon team. Keep Calm and Build something.
 
 </div>
 
